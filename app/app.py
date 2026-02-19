@@ -12,7 +12,7 @@ from ultralytics import YOLO
 # =========================
 # CONFIG
 # =========================
-MODEL_PATH = os.path.join("C:/Physics Wallah/Project_Discussion/Helmet_Detection_Part2_16Feb_8PM/Helmet detection/model/best.pt")
+MODEL_PATH = os.path.join("E:/ML Projects/helmet-detection-project/model/best.pt")
 UPLOAD_DIR = os.path.join("app/uploads")
 RESULTS_DIR = os.path.join("app/results")
 

@@ -11,7 +11,7 @@ from datetime import datetime
 from ultralytics import YOLO
 
 # Load your trained YOLO model
-model = YOLO("C:/Users/hp/OneDrive/Desktop/Helmet detection/model/best.pt")
+model = YOLO("E:/ML Projects/helmet-detection-project/model/best.pt")
 
 # Try USB camera (0 = default, 1 = external USB, 2 = another USB, etc.)
 cap = cv2.VideoCapture(2, cv2.CAP_DSHOW)  # change to 0, 1, 2 until your USB cam works

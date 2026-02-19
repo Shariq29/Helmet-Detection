@@ -6,20 +6,41 @@ Real-time helmet detection system built using YOLOv8 to improve industrial safet
 
 📌 Project Objective
 
-Industrial workplaces require strict helmet compliance to reduce workplace injuries. This project builds an automated computer vision system that detects whether a person is wearing a helmet in real-time using deep learning.
-
-🚀 Features
-
-&nbsp; 1. End-to-end computer vision pipeline
-
-&nbsp; 2. YOLOv8-based object detection
-
-&nbsp; 3. Real-time image and video inference
-
-&nbsp; 4. REST API deployment using FastAPI
-
-&nbsp; 5. Docker container support for portability
-
-&nbsp; 6. Modular and scalable project structure
+A computer vision project that detects whether workers are wearing **safety helmets** and **reflective jackets** using a deep learning object detection model.  
+The system is deployed using **FastAPI** and provides an API endpoint for real-time predictions.
 
 ---
+
+## Project Overview
+
+This project uses a trained object detection model to identify:
+
+- Person
+- Helmet
+- No Helmet
+- Reflective Jacket
+- No Reflective Jacket
+
+The API allows users to upload an image and receive detection results.
+
+---
+
+## Tech Stack
+
+- Python
+- YOLO (Ultralytics)
+- OpenCV
+- FastAPI
+- Uvicorn
+
+---
+
+## Dataset
+
+Dataset used for training:
+
+Safety Helmet and Reflective Jacket Dataset  
+https://www.kaggle.com/datasets/niravnaik/safety-helmet-and-reflective-jacket
+
+---
+
